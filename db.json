@@ -1,0 +1,27 @@
+{
+  "user": [
+    {
+      "username": "subha",
+      "age": "24",
+      "email": "subha@gmail.com",
+      "password": "1234",
+      "dob": "2026-07-05",
+      "course": "React Developer",
+      "profileurl": "https://cdn.pixabay.com/photo/2021/07/05/14/07/dog-6389277_1280.jpg",
+      "gender": "Male",
+      "id": "0PWSSfR-Tqk"
+    },
+    {
+      "username": "Subhakanta",
+      "age": "25",
+      "email": "subhakanta@gmail.com",
+      "password": "123456",
+      "dob": "2026-07-05",
+      "course": "Java Full Stack",
+      "profileurl": "https://cdn.pixabay.com/photo/2015/11/15/20/21/cat-1044750_1280.jpg",
+      "gender": "Male",
+      "id": "3_QAE56ptoI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
